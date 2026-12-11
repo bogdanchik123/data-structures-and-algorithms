@@ -1,0 +1,18 @@
+{
+  "variant": 10,
+  "seed": 40,
+  "self_check_results": {
+    "lab01": "PASS",
+    "lab02": "PASS",
+    "lab03": "PASS",
+    "lab04": "PASS",
+    "lab05": "PASS",
+    "lab06": "PASS",
+    "lab07": "PASS",
+    "lab08": "PASS"
+  },
+  "runner_output": "[PASS] lab01: OK\n[PASS] lab02: OK\n[PASS] lab03: OK\n[PASS] lab04: OK\n[PASS] lab05: OK\n[PASS] lab06: OK\n[PASS] lab07: OK\n[PASS] lab08: OK\nAll 8 laboratory self-check suites passed. Variant=10, seed=40.",
+  "python": "3.13.5",
+  "platform": "Linux x86_64",
+  "note": "Self-checks and compile checks were run locally against the eight solution modules."
+}
