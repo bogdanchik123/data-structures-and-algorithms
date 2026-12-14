@@ -1,0 +1,25 @@
+{
+  "variant": 10,
+  "seed": 40,
+  "base_seed": 30,
+  "sets": [
+    "arrays",
+    "ops",
+    "texts",
+    "pairs"
+  ],
+  "files": [
+    "arrays_random_1000..100000.txt",
+    "arrays_sorted_1000..100000.txt",
+    "arrays_reversed_1000..100000.txt",
+    "arrays_dups_1000..100000.txt",
+    "ops_stack.txt",
+    "ops_deque.txt",
+    "ops_append_sizes.txt",
+    "texts_small_alphabet.txt",
+    "texts_natural.txt",
+    "patterns.txt",
+    "pairs_keys.txt"
+  ],
+  "note": "Official scripts/generate_data.py was run for --variant 10 and each listed set; large generated files are intentionally not committed."
+}
